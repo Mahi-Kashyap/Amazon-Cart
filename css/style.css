@@ -1,0 +1,202 @@
+body {
+    overflow-x: hidden;
+    /* background-color: red; */
+}
+.logo:hover {
+    border: 1px solid white;
+    padding: 5px;
+}
+.logo1:hover {
+    border: 1px solid white;
+}
+.input-group {
+    height: 50px;
+    margin-top: 15px;
+}
+
+.navrow {
+    height: 60px;
+}
+
+.navtext {
+    margin-top: -10px;
+}
+.search_dropdown:hover {
+    background-color: rgb(158, 149, 149);
+    color: rgb(65, 63, 63);
+}
+
+.search_box {
+    border-radius: 0px 5px 5px 0px;
+    background-color: #F3A847;
+    border: 1px solid #F3A847;
+}
+
+.search_box:hover {
+    background-color: rgb(210, 152, 45);
+}
+
+.searchbar {
+    margin-top: -3px;
+    margin-left: 15px;
+    width: 500px;
+}
+
+.en {
+    text-decoration: none;
+    color: white;
+    margin-left: 15px;
+}
+
+.en:hover {
+    border: 1px solid white;
+    padding: 5px;
+}
+
+.cart {
+    color: white;
+    font-size: 40px;
+    margin-top: -5px;
+}
+
+.carttext {
+    margin-top: 20px;
+}
+.items-row {
+    background-color: #212F40;
+}
+
+.nav2row ul li {
+    list-style-type: none;
+    display: inline;
+}
+
+.nav2row ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 5px;
+}
+
+.nav2row ul li a:hover {
+    border: 1px solid white;
+    padding: 5px;
+}
+
+.fashionrow {
+    border-bottom: 1px solid lightgrey;
+    height: 45px;
+    text-align: center;
+}
+
+.fashiontext a {
+    color: grey;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.maintext {
+    margin-left: -70px;
+}
+
+.percent {
+    color: red;
+    margin-left: -70px;
+    font-size: 30px;
+}
+
+.rupees {
+    font-size: 32px;
+}
+
+.percenticon {
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    text-align: center;
+    padding-top: 2px;
+    border: 1px solid;
+    margin-left: -60px;
+}
+
+swiper-container {
+    width: 100%;
+    height: 100%;
+}
+
+swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.mySwiper {
+    width: 100%;
+    padding: 30px 0;
+    /* background: #fff; */
+    margin-left: -50px;
+    /* margin-top: 20px; */
+}
+
+.offer
+{
+    font-size: 14px;
+    margin-left: 10px;
+    line-height: 1.3;
+}
+.location
+{
+    text-decoration: none;
+    color: rgb(6,6,175);
+    font-size: 12px;
+}
+.locationrow
+{
+    margin-left: -10px;
+}
+.cartbtn
+{
+    height: 35px;
+    width: 210px;
+    margin-left: 18px;
+    margin-top: 10px;
+}
+.buybtn
+{
+    height: 35px;
+    width: 210px;
+    margin-left: 18px;
+    margin-top: 10px;
+    background-color: #FF6E04;
+}
+.buybtn:hover{
+    background-color: #FF6E04;
+}
+.form-select
+{
+    width: 210px;
+    height: 38px;
+    background-color: rgb(249, 246, 246);
+}
+.wishbtn
+{
+    width: 210px;
+}
+.chart
+{
+    text-decoration: none;
+    margin-left: -70px;
+    color:rgb(6,6,175);
+}
+.chart:hover{
+    border-bottom: 1px solid rgb(6,6,175);
+}
